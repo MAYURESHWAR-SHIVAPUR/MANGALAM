@@ -1,0 +1,5 @@
+.industry_card_img:hover{
+    position: absolute;
+    scale: 1.2;
+    background-color: black;
+}

@@ -1,0 +1,29 @@
+@font-face {
+    font-family: "Jaro";
+    src: url("./Jaro-Regular-VariableFont_opsz.ttf") format("truetype");
+    /* font-weight: normal; */
+    font-style: normal;
+}
+
+@font-face {
+    font-family: "Popins";
+    src: url("./Poppins-Regular.ttf") format("truetype");
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+@font-face {
+    font-family: "Inter";
+    src: url("./Inter-VariableFont_opsz\,wght.ttf") format("truetype");
+    /* font-weight: normal; */
+    font-style: normal;
+}
+
+
+@font-face {
+    font-family: "Urbanist";
+    src: url("./Urbanist-VariableFont_wght.ttf") format("truetype");
+    /* font-weight: normal; */
+    font-style: normal;
+}

@@ -1,0 +1,334 @@
+/* Tablet */
+@media (max-width:768px) {}
+
+/* Mobile */
+@media (max-width:760px) {
+
+    /* ---------- Header------------- */
+    #header nav {
+        padding: 1rem;
+    }
+
+    #header nav article {
+        display: none;
+    }
+
+    /* ---------- Content------------- */
+
+    #Content {
+        margin-top: 15vh;
+    }
+
+    #Hero {
+        display: block;
+    }
+
+    #Hero figure {
+        width: 95%;
+    }
+
+    #Hero figure img {
+        width: 100%;
+    }
+
+    #Hero aside nav,
+    #Hero article {
+        flex-wrap: wrap;
+    }
+
+    #Hero aside {
+        margin-top: 5vh;
+        width: 90%;
+        padding: 0 1rem;
+    }
+
+    #Hero aside h1 {
+        font-size: 2rem;
+    }
+
+    #Hero article button {
+        width: 100%;
+        margin-top: 2vh;
+    }
+
+    /* ---------- Technical------------- */
+
+    #Technical {
+        padding: 0 1rem;
+        height: fit-content;
+        padding-bottom: 15vh;
+    }
+
+    #Technical h1 {
+        font-size: 1.5rem;
+    }
+
+    #Technical p {
+        font-size: 0.8rem !important;
+        letter-spacing: 1.5px !important;
+    }
+
+    #Technical .spec-table thead th {
+        font-size: 1rem;
+        overflow: hidden;
+    }
+
+
+    #Technical .spec-table tbody td {
+        height: 60px;
+        overflow: hidden;
+    }
+
+
+    #Technical button {
+        width: 100%;
+        z-index: 99;
+        opacity: 1;
+        font-size: 1rem;
+    }
+
+
+    /* --------------------Build To Last ----------------------------------------- */
+
+
+
+    #Build,
+    #Frequently,
+    #Versatile,
+    #Advanced,
+    #Trusted,
+    #Piping {
+        padding: 20px;
+        height: fit-content;
+    }
+
+
+    #Build h1 {
+        font-size: 2rem;
+    }
+
+
+    #Build .features-grid {
+        width: 80vw;
+        flex-wrap: wrap;
+
+    }
+
+    #Build .features-grid .feature-card {
+        width: 100%;
+        padding: 20px;
+    }
+
+
+    /* --------------------------------Frequestly asked Questoins----------------------------------------- */
+
+
+    .faq_question h3 {
+        font-size: 1rem;
+    }
+
+
+    .faq_answer p {
+        font-size: 0.8rem;
+    }
+
+    .catalogue_left h2 {
+        font-size: 1rem;
+    }
+
+    .catalogue_left p {
+        font-size: 0.8rem;
+    }
+
+
+    .catalogue_container {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+    }
+
+
+    .catalogue_btn,
+    .catalogue_input {
+        width: 50%;
+        padding: 10px;
+        font-size: 1rem;
+        height: 30px;
+        transform: translateX(-65%);
+        margin-left: 50%;
+    }
+
+    /* --------------------------------Versatile Applications Across Industries----------------------------------------- */
+
+    #Versatile {
+        padding: 0 !important;
+        height: fit-content;
+    }
+
+    #Versatile article {
+        flex-direction: column;
+        padding: 10px;
+        width: 100%;
+    }
+
+    #Versatile article div {
+        width: 100%;
+        ;
+    }
+
+    #Versatile h1 {
+        font-size: 1.5rem;
+        text-align: start;
+    }
+
+
+    #Versatile p {
+        font-size: 0.8rem;
+        text-align: start;
+    }
+
+    #Versatile .wrapper {
+        width: 100%;
+        flex-direction: column;
+        flex-wrap: wrap;
+    }
+
+
+    .industry_card_content h2 {
+        font-size: 1.5rem;
+    }
+
+    .industry_card_content p {
+        font-size: 0.8rem !important;
+    }
+
+    /* --------------------------------Advanced HDPE Pipe Manufacturing Process ----------------------------------------- */
+
+
+
+    #Advanced h1,
+    #Trusted h1,
+    #Piping h1,
+    #Resource h1 {
+        font-size: 1.5rem;
+    }
+
+
+
+    #Advanced p,
+    #Trusted p,
+    #Piping p,
+    #Resource p {
+        font-size: 0.8rem;
+        color: gray;
+        margin-top: 5vh;
+        font-weight: 100;
+
+    }
+
+    #Advanced #Process {
+        width: 65% !important;
+    }
+
+
+    #Process nav button {
+        display: none;
+    }
+
+    #Process nav button:first-child {
+        display: block;
+    }
+
+    #Process article {
+        flex-direction: column;
+    }
+
+
+    #Process article h2 {
+        font-size: 1.2rem;
+    }
+
+    /* -------------------------------- Trusted Performance. Proven Results ----------------------------------------- */
+
+
+    #Trusted .wrapper,
+    #Piping .wrapper {
+        flex-direction: column;
+
+    }
+
+    #Review {
+        width: 55vw;
+    }
+
+    /* -------------------------------- Complete Piping Solutions Portfolio  ----------------------------------------- */
+
+
+    #Piping .wrapper {
+        padding-left: 10vw;
+    }
+
+    #Piping .wrapper article {
+        width: 60%;
+        overflow: hidden;
+        margin-left: 15vw;
+        height: fit-content;
+        padding-bottom: 15vh;
+        margin-top: 5vh;
+    }
+
+
+    #Piping .wrapper article button {
+        display: none;
+    }
+
+    /* --------------------------------  Resource & Download   ----------------------------------------- */
+
+
+    #Resource .catalogue_container {
+        margin-left: 10px;
+    }
+
+    /* --------------------------------   Contact Us    ----------------------------------------- */
+
+
+    #Contact_Us {
+        padding: 10px;
+    }
+
+
+    .contactBlock {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+
+    .contactBlock article {
+        width: 100%;
+    }
+
+
+    .contactBlock form {
+        width: 60% !important;
+    }
+
+    /* --------------------------------   footer    ----------------------------------------- */
+
+
+    .footer section {
+        flex-direction: column;
+        gap: 10vh 0;
+    }
+
+    .footer nav,
+    .footer aside{
+        flex-direction: column;
+    }
+
+    
+    .footer aside{
+        width: 100%;
+        gap: 30px 0;
+    }
+}

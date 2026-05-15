@@ -1,0 +1,1233 @@
+@import url("./assets/fonts/font.css");
+@import url("./varible.css");
+
+
+* {
+    margin: 0;
+    padding: 0;
+    outline: none;
+    font-family: "Inter", sans-serif;
+    overflow-x: hidden;
+}
+
+i {
+    overflow: hidden;
+}
+
+/* --------------------------------Nav Bar----------------------------------------- */
+
+#header figure img {
+    transition: var(--transition);
+
+    &:hover {
+        scale: 1.1;
+
+    }
+}
+
+#header nav {
+    height: 10vh;
+    width: 90vw;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 10vw;
+    border-bottom: var(--border);
+    background-color: var(--white);
+    z-index: 999;
+}
+
+
+#header nav article button {
+    width: fit-content;
+    margin-right: 5vw;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-weight: 500;
+    font-size: var(--fs-lg);
+    transition: var(--transition);
+
+    &:hover {
+        scale: 1.1;
+
+    }
+
+}
+
+
+#header nav article button:last-child {
+    background-color: blue;
+    padding: 0.5rem 1rem;
+    border-radius: 0.4rem;
+    color: var(--white);
+    transition: var(--transition);
+
+    &:hover {
+        background-color: var(--black);
+        color: var(--white);
+        scale: 1.1;
+    }
+}
+
+/* --------------------------------Content----------------------------------------- */
+
+#Content {
+    position: relative;
+    height: fit-content;
+    width: 100vw;
+    margin-top: 10vh;
+    background-color: #ffffff57;
+    overflow: hidden;
+}
+
+#Content::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("../assets/img/noise.png");
+    background-size: cover;
+    background-position: center;
+    opacity: 0.3;
+    pointer-events: none;
+    z-index: 0;
+}
+
+#Content>* {
+    position: relative;
+    z-index: 1;
+}
+
+#Content p {
+    padding: 3vh 10vw;
+    font-size: var(--fs-lg);
+
+}
+
+#Hero {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0 10vw;
+    overflow: hidden !important;
+}
+
+#Hero figure {
+    width: 40vw;
+    overflow: hidden;
+}
+
+#Hero figure img {
+    position: relative;
+    max-height: 90vh;
+    border-radius: 15px;
+
+}
+
+#Hero figure .empty {
+    height: 100px;
+    aspect-ratio: 1/1;
+    background-color: var(--white);
+    border-radius: 5px;
+    border: var(--border);
+}
+
+#Hero figcaption {
+    width: fit-content;
+    overflow-x: scroll;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 15px;
+}
+
+#Hero aside {
+    width: 40vw;
+    height: fit-content;
+    overflow: hidden;
+}
+
+#Hero aside nav {
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    gap: 3vw;
+}
+
+#Hero aside nav button {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: fit-content;
+    padding: 0.25rem 0.5rem;
+    background-color: var(--white);
+    border: var(--border);
+    border-radius: 0.5rem;
+    transition: var(--transition);
+
+    &:hover {
+        background-color: var(--black);
+        color: var(--white);
+        scale: 1.1;
+    }
+}
+
+#Hero nav button img {
+    height: 25px;
+}
+
+#Hero section h1 {
+    margin-top: 2vh;
+    font-size: var(--fs-4xl);
+    font-family: "Urbanist";
+    font-weight: bold;
+}
+
+#Hero ul li {
+    list-style: none;
+    font-size: var(--fs-lg);
+    margin: 15px 0;
+    text-decoration: none;
+}
+
+#Hero ul li i {
+    color: navy;
+    font-size: medium;
+    margin-right: 2px;
+
+}
+
+#Hero #block {
+    height: fit-content;
+    width: 85%;
+    margin-top: 2%;
+    background-color: var(--white);
+    border: var(--border);
+    border-radius: 15px;
+    padding: 15px;
+}
+
+#Hero #block p {
+    text-align: start;
+    padding: 0;
+    color: var(--gray);
+    font-size: medium;
+}
+
+#Hero #block h3 {
+    font-weight: bold;
+    font-size: var(--fs-xl);
+    margin: 15px 0;
+}
+
+#Hero #block .info,
+#Hero #block .info_1 {
+    background-color: var(--yellow-bg);
+    border-radius: 5px;
+    padding: 0.5rem 1rem;
+    font-size: medium;
+    font-family: "Popins";
+    width: fit-content;
+    display: inline-block;
+    color: var(--yellow-text);
+    margin-right: 5px;
+}
+
+#Hero #block .info_1 {
+    background-color: #F3F4F6;
+    color: var(--black);
+    margin-top: 10px;
+
+}
+
+#Hero article {
+    margin-top: 2vh;
+    width: 90%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* flex-wrap: wrap; */
+
+}
+
+#Hero article button,
+#Build button {
+    padding: 0.8rem 1.5rem;
+    border-radius: 8px;
+    font-size: var(--fs-lg);
+    display: inline-block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2px;
+    width: fit-content;
+    overflow: hidden;
+    border: var(--border-primary);
+    transition: var(--transition);
+    background-color: transparent;
+}
+
+#Hero article button:first-child,
+#Build button {
+    background-color: var(--primary);
+    color: var(--white);
+    border: var(--border-primary);
+
+    &:hover {
+        background-color: transparent;
+        color: var(--black);
+    }
+}
+
+#Hero article button:last-child:hover {
+    background-color: var(--primary);
+    color: var(--white);
+}
+
+#Content footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#Content footer p {
+    text-align: center;
+    margin-top: 5vh;
+    color: var(--gray);
+}
+
+#Content footer div {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 50px;
+    width: fit-content;
+    overflow: hidden;
+}
+
+#Content footer div img {
+    height: 150px;
+    aspect-ratio: 1/1;
+}
+
+/* --------------------------------Technical----------------------------------------- */
+#Technical {
+    height: 100vh;
+    padding: 100px;
+    background-color: var(--dark-bg);
+    overflow: hidden;
+}
+
+#Technical h1,
+#Technical p,
+#Build h1,
+#Build p,
+#Versatile h1,
+#Versatile p {
+    color: var(--white);
+    font-weight: bolder;
+    font-size: 48px;
+    margin: 2vh 0;
+}
+
+#Technical .table-container {
+    width: 100%;
+    margin-top: 5vh;
+}
+
+#Technical .spec-table {
+    width: 100%;
+    color: var(--white);
+    background-color: var(--dark-card-2);
+    /* padding: 1rem; */
+    border-radius: 15px;
+}
+
+
+#Technical .spec-table thead th {
+    font-size: var(--fs-lg);
+    font-weight: 500;
+    text-align: start;
+    display: inline-block;
+    width: 45%;
+    padding: 1rem 0rem;
+    padding-left: 5%;
+
+}
+
+#Technical .spec-table tbody td {
+    width: 45%;
+    display: inline-block;
+    padding: 1rem 0rem;
+    padding-left: 5%;
+    background-color: var(--dark-card);
+    font-size: medium;
+}
+
+
+#Technical button {
+    margin-left: 50%;
+    transform: translateX(-50%);
+    margin-top: 5vh;
+    padding: 0.8rem 1.2rem;
+    font-size: var(--fs-lg);
+    border: 2px solid var(--white);
+    background-color: transparent;
+    color: var(--white);
+    border-radius: 8px;
+    transition: var(--transition);
+
+    &:hover {
+        background-color: var(--white);
+        color: var(--black);
+    }
+}
+
+
+/* --------------------------------Build To Last ----------------------------------------- */
+
+#Build,
+#Frequently,
+#Versatile,
+#Advanced,
+#Trusted,
+#Piping {
+    position: relative;
+    height: 110vh;
+    width: 100vw;
+    padding: 100px;
+    overflow: hidden;
+    border-bottom: 2px solid gainsboro;
+}
+
+#Build::before,
+#Frequently::before,
+#Versatile::before,
+#Advanced::before,
+#Trusted::before,
+#Piping::before,
+#Resource::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("../assets/img/noise.png");
+    opacity: 0.2;
+    pointer-events: none;
+}
+
+#Build h1,
+#Build p {
+    color: var(--black);
+}
+
+#Build .features-grid {
+    width: 85%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5vh;
+    flex-wrap: wrap;
+    margin-top: 10vh;
+}
+
+
+#Build .features-grid .feature-card {
+    width: 25%;
+    background-color: var(--white);
+    border-radius: 10px;
+    border: var(--border);
+    padding: 30px;
+
+}
+
+
+#Build .features-grid .feature-card h3 {
+    margin: 10px 0;
+    font-size: var(--fs-lg);
+
+    font-weight: bold;
+}
+
+#Build .features-grid .feature-card p {
+    font-size: medium;
+    color: var(--text-light);
+    font-weight: 100;
+
+}
+
+#Build button {
+    margin-left: 50%;
+    margin-top: 10vh;
+    transform: translateX(-100%);
+}
+
+/* --------------------------------Frequestly asked Questoins----------------------------------------- */
+
+#Frequently {
+    padding: 100px 200px;
+}
+
+.faq_container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.faq_item {
+    background: var(--white);
+    border: var(--border-light);
+    border-radius: 20px;
+    padding: 24px;
+    width: 70%;
+}
+
+.faq_question {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.faq_question h3 {
+    font-size: 1.5rem;
+    font-weight: 500;
+}
+
+.faq_toggle_btn {
+    height: 42px;
+    width: 42px;
+    border: none;
+    border-radius: 50%;
+    background: #f3f3f3;
+    font-size: 1.3rem;
+    cursor: pointer;
+}
+
+.faq_answer {
+    margin-top: 18px;
+}
+
+.faq_answer p {
+    max-width: 1100px;
+    color: var(--text-gray);
+    line-height: 1.6;
+}
+
+
+
+.catalogue_container {
+    margin-top: 70px;
+    padding: 28px;
+    border-radius: 20px;
+    background: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    width: 70%;
+    border: 2px solid #dbdbdb;
+}
+
+.catalogue_left h2 {
+    font-size: var(--fs-3xl);
+    font-weight: 600;
+}
+
+.catalogue_left p {
+    margin-top: 10px;
+    color: var(--text-gray);
+    font-size: var(--fs-md);
+}
+
+.catalogue_right {
+    width: 450px;
+
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.catalogue_input {
+    height: 60px;
+    padding: 0 20px;
+    border: 1px solid #d0d0d0;
+    border-radius: 14px;
+    outline: none;
+    font-size: var(--fs-sm);
+}
+
+.catalogue_btn {
+    height: 60px;
+    border: 2px solid #283593;
+    border-radius: 14px;
+    background: #283593;
+    color: var(--white);
+    font-size: var(--fs-sm);
+    cursor: pointer;
+    transition: var(--transition);
+
+    &:hover {
+        background-color: transparent;
+        color: #283593;
+    }
+}
+
+/* --------------------------------Versatile Applications Across Industries----------------------------------------- */
+
+
+#Versatile article {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100vw;
+    height: fit;
+}
+
+
+#Versatile article div {
+    width: 50%;
+}
+
+
+#Versatile article div:last-child {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+
+
+#Versatile h1,
+#Versatile p {
+    color: var(--black);
+}
+
+
+#Versatile article div button {
+    height: 50px;
+    aspect-ratio: 1/1;
+    border-radius: 50%;
+    background-color: var(--white);
+    font-size: var(--fs-lg);
+    transition: var(--transition-fast);
+
+    &:hover {
+        background-color: var(--black);
+        color: var(--white);
+    }
+
+}
+
+.industry_card {
+    position: relative;
+    max-height: 50vh;
+    max-width: 50vh;
+    aspect-ratio: 1/1;
+    overflow: hidden;
+    border-radius: 40px;
+    overflow: hidden;
+    margin-top: 10vh;
+}
+
+.industry_card_media {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+}
+
+.industry_card_img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+
+    &:hover {
+        scale: 1.5;
+    }
+}
+
+.industry_card_overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(to top,
+            var(--overlay),
+            rgba(0, 0, 0, 0.1));
+}
+
+.industry_card_content {
+    position: absolute;
+    left: 30px;
+    bottom: 35px;
+    color: var(--white);
+}
+
+.industry_card_content h2 {
+    font-size: var(--fs-2xl);
+    font-weight: 500;
+}
+
+.industry_card_content p {
+    width: 85%;
+    margin-top: 18px;
+    color: rgba(255, 255, 255, 0.8);
+    line-height: 1.6;
+    font-size: 1.1rem;
+}
+
+#Versatile .wrapper {
+    width: fit-content;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 50px;
+    overflow: hidden;
+}
+
+
+
+
+/* --------------------------------Advanced HDPE Pipe Manufacturing Process ----------------------------------------- */
+
+
+
+#Advanced h1,
+#Advanced p,
+#Trusted h1,
+#Trusted p,
+#Piping h1,
+#Piping p,
+#Resource h1,
+#Resource p {
+    text-align: center;
+    font-size: var(--fs-3xl);
+    font-weight: bolder;
+    width: 60%;
+    margin-left: 50%;
+    transform: translateX(-60%);
+}
+
+
+#Advanced p,
+#Trusted p,
+#Piping p,
+#Resource p {
+    font-size: var(--fs-sm);
+    color: var(--gray);
+    margin-top: 5vh;
+}
+
+#Process {
+    padding: 2rem;
+    border: var(--border-light);
+    border-radius: 2rem;
+    background: var(--bg-card);
+    font-family: sans-serif;
+    width: 80%;
+    margin-top: 5vh;
+}
+
+#Process nav {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+#Process nav button {
+    padding: .9rem 2rem;
+    border: 1px solid #cfcfcf;
+    border-radius: 3rem;
+    background-color: var(--white);
+    font-size: var(--fs-sm);
+    cursor: pointer;
+    transition: var(--transition);
+
+    &:hover {
+        background-color: var(--primary-dark);
+        color: var(--white);
+    }
+}
+
+#Process nav button:first-child {
+    background: var(--primary-dark);
+    color: var(--white);
+    border: none;
+}
+
+#Process article {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 4rem;
+    margin-top: 4rem;
+}
+
+#Process aside {
+    flex: 1;
+}
+
+#Process h2 {
+    font-size: var(--fs-2xl);
+    margin-bottom: 1.5rem;
+}
+
+#Process p {
+    font-size: 1.3rem;
+    line-height: 1.7;
+    color: #555;
+    margin-bottom: 2rem;
+    text-align: start;
+    margin: 0;
+    transform: translateX(0px);
+}
+
+#Process ul {
+    margin-top: 2vh;
+    font-size: var(--fs-lg);
+    font-weight: bold;
+}
+
+#Process li {
+    margin-bottom: 1rem;
+}
+
+#Process figure {
+    flex: 1;
+    position: relative;
+    margin: 0;
+    width: 100%;
+    aspect-ratio: 2/1;
+    overflow: hidden;
+}
+
+#Process img {
+    width: 100%;
+    aspect-ratio: 2/1;
+    border-radius: 2rem;
+    display: block;
+    background-size: cover;
+}
+
+#Process figure button {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 4rem;
+    aspect-ratio: 1;
+    border: none;
+    border-radius: 50%;
+    background: var(--white);
+    font-size: var(--fs-2xl);
+    cursor: pointer;
+}
+
+#Process figure button:first-child {
+    left: 1rem;
+}
+
+#Process figure button:last-child {
+    right: 1rem;
+}
+
+/* -------------------------------- Trusted Performance. Proven Results ----------------------------------------- */
+
+#Trusted .wrapper {
+    display: flex;
+    width: fit-content;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 20px;
+    overflow: scroll;
+}
+
+#Review {
+    padding: 3rem;
+    border: 1px solid #ddd;
+    border-radius: 2rem;
+    background: var(--bg-light);
+    font-family: sans-serif;
+    width: 25vw;
+    margin-top: 5vh;
+}
+
+#Review span {
+    font-size: 7rem;
+    color: #283593;
+    line-height: 0.3;
+}
+
+#Review h2 {
+    font-size: var(--fs-2xl);
+    margin: 1rem 0;
+    width: 100%;
+}
+
+#Review p {
+    color: var(--text-gray);
+    line-height: 1.7;
+    font-size: var(--fs-sm);
+    text-align: start;
+    margin-left: 0;
+    transform: translateX(0px);
+    margin-top: 0;
+    width: 100%;
+    font-weight: 100;
+}
+
+#Review footer {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: 4rem;
+}
+
+#Review button {
+    width: 4rem;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: var(--light-gray);
+    outline: none;
+    border: none;
+}
+
+#Review h3,
+#Review small {
+    margin: 0;
+}
+
+#Review small {
+    color: var(--text-gray);
+}
+
+/* -------------------------------- Complete Piping Solutions Portfolio  ----------------------------------------- */
+
+#Piping {
+    height: 130vh;
+}
+
+#Piping .wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-left: -100px;
+    width: 100%;
+    margin-top: 5vh;
+}
+
+
+#Piping .wrapper article {
+    height: 60vh;
+    aspect-ratio: 1/1.3;
+    background-color: var(--white);
+    border-radius: 15px;
+    padding: 2rem;
+    border: var(--border);
+}
+
+#Piping .wrapper article h3 {
+    font-size: var(--fs-2xl);
+    font-weight: 100;
+}
+
+#Piping .wrapper article p {
+    text-align: start;
+    margin: 0;
+    transform: translateX(0);
+    font-weight: 400;
+    font-size: var(--fs-sm);
+    width: 100%;
+    margin-top: 3vh;
+    line-height: 1.5rem;
+    color: #4C545C;
+    font-family: 'Inter';
+}
+
+#Piping .wrapper article img {
+    height: 35%;
+    aspect-ratio: 2/1;
+    background: var(--black);
+    border-radius: 15px;
+    background-size: cover;
+    margin-top: 5vh;
+}
+
+
+#Piping .wrapper article button {
+    width: 90%;
+    height: fit-content;
+    border-radius: 10px;
+    background-color: #2b399008;
+    font-size: var(--fs-lg);
+    padding: 1rem;
+    color: var(--primary);
+    border: 1px solid #2b39904f;
+    transition: var(--transition-fast);
+    margin-top: 2vh;
+
+    &:hover {
+        background-color: var(--primary);
+        color: var(--white);
+    }
+}
+
+/* --------------------------------  Resource & Download   ----------------------------------------- */
+
+#Resource {
+    padding-top: 15vh;
+}
+
+#Resource h1,
+#Resource p {
+    transform: translateX(-40%);
+}
+
+
+#Resource .catalogue_container {
+    flex-direction: column;
+    margin-left: 150px;
+    border-radius: 10px;
+    margin-bottom: 15vh;
+}
+
+#Resource .catalogue_container article {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    /* background: pink; */
+}
+
+#Resource .catalogue_container article h5 {
+    font-size: var(--fs-lg);
+    font-weight: 100;
+
+}
+
+#Resource .catalogue_container article h5,
+#Resource .catalogue_container article p {
+    width: fit-content;
+    height: fit-content;
+    margin: 0;
+    transform: translateX(0);
+
+}
+
+
+/* --------------------------------   Contact Us    ----------------------------------------- */
+
+#Contact_Us {
+    padding: 150px;
+    border-top: var(--border);
+}
+
+
+.contactBlock {
+    display: flex;
+    justify-content: space-between;
+    gap: 5rem;
+    padding: 4rem;
+    border-radius: 2.5rem;
+    background: #232d7c;
+    color: var(--white);
+}
+
+.contactBlock article {
+    width: 55%;
+}
+
+.contactBlock h2 {
+    font-size: var(--fs-2xl);
+    line-height: 1.1;
+    margin-bottom: 1rem;
+    margin-top: 6vh;
+}
+
+.contactBlock p {
+    max-width: 700px;
+    font-size: var(--fs-sm);
+    line-height: 1.7;
+    color: #d9d9d9;
+    margin-bottom: 1rem;
+}
+
+.contactBlock hr {
+    border: none;
+    height: 1px;
+    background: #ffffff34;
+    margin-bottom: 2rem;
+}
+
+.contactBlock small {
+    display: block;
+    font-size: var(--fs-sm);
+    line-height: 1.8;
+    color: #d9d9d9;
+}
+
+.contactBlock a {
+    color: var(--white);
+}
+
+.contactBlock form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    min-width: 450px;
+    padding: 2rem;
+    border-radius: 2rem;
+    background: #ececec;
+}
+
+.contactBlock h3 {
+    color: #222;
+    font-size: 1.5rem;
+    margin-bottom: .5rem;
+}
+
+.contactBlock input,
+.contactBlock select {
+    padding: .8rem;
+    border: none;
+    outline: none;
+    border-radius: .8rem;
+    font-size: 0.8rem;
+    background: var(--white);
+}
+
+.contactBlock label {
+    display: flex;
+    overflow: hidden;
+    border-radius: .8rem;
+    background: var(--white);
+}
+
+.contactBlock label select {
+    width: 90px;
+    border-radius: 0;
+    border-right: 1px solid var(--light-gray);
+}
+
+.contactBlock label input {
+    flex: 1;
+    border-radius: 0;
+}
+
+.contactBlock button {
+    padding: .8rem;
+    border: none;
+    border-radius: 1rem;
+    background: #1f2329;
+    color: var(--white);
+    font-size: 1.1rem;
+    cursor: pointer;
+}
+
+
+/* --------------------------------   footer    ----------------------------------------- */
+
+
+
+.footer {
+    background: var(--bg-light);
+    padding: 4rem 10%;
+    color: #555;
+    padding-bottom: 0;
+}
+
+.footer section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 3rem;
+    border: var(--border-light);
+    border-radius: 2rem;
+    margin-bottom: 4rem;
+    background-color: var(--white);
+}
+
+.footer section img {
+    width: 130px;
+}
+
+.footer h2 {
+    max-width: 420px;
+    font-size: 1.4rem;
+    line-height: 1.2;
+    color: #111;
+}
+
+.footer h2 span {
+    color: #293c9b;
+}
+
+.footer nav {
+    display: flex;
+    justify-content: space-between;
+    gap: 3rem;
+    margin-bottom: 4rem;
+}
+
+.footer ul,
+.footer menu,
+.footer address {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.footer h3 {
+    margin-bottom: 1.5rem;
+    color: #111;
+    font-size: var(--fs-sm);
+}
+
+.footer li,
+.footer address a {
+    margin-bottom: 1rem;
+}
+
+.footer a {
+    color: var(--text-gray);
+    text-decoration: none;
+    display: block;
+}
+
+.footer address {
+    font-style: normal;
+}
+
+.footer address menu {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--light-gray);
+}
+
+.footer aside {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 2rem;
+    border-top: 1px solid #dcdcdc;
+}
+
+.footer aside menu {
+    display: flex;
+    gap: 3rem;
+}
+
+.footer * {
+    overflow: hidden;
+}
+
+
+
+@import url("./responsive.css");
